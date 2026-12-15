@@ -1,0 +1,28 @@
+
+body {
+    font-family: Arial;
+    background-color: lightblue;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    width: 500px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+textarea {
+    width: 90%;
+    height: 120px;
+    padding: 10px;
+}
+
+button {
+    background: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
